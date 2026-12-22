@@ -1,7 +1,7 @@
 ## Put comments here that give an overall description of what your
 ## functions do
 
-## These functions work together to cache the inverse of an invertible matrix.
+## These functions work together to create the inverse of an invertible matrix.
 ## Instead of repeatedly computing the matrix inverse, it is stored in a cache
 ## and retrieved whenever the matrix has not changed.
 
